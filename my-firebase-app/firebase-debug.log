@@ -1,0 +1,28 @@
+[debug] [2026-04-07T05:45:44.973Z] ----------------------------------------------------------------------
+[debug] [2026-04-07T05:45:44.974Z] Command:       /opt/homebrew/Cellar/node/25.9.0_1/bin/node /opt/homebrew/bin/firebase init hosting
+[debug] [2026-04-07T05:45:44.975Z] CLI Version:   15.13.0
+[debug] [2026-04-07T05:45:44.975Z] Platform:      darwin
+[debug] [2026-04-07T05:45:44.975Z] Node Version:  v25.9.0
+[debug] [2026-04-07T05:45:44.975Z] Time:          Tue Apr 07 2026 11:15:44 GMT+0530 (India Standard Time)
+[debug] [2026-04-07T05:45:44.975Z] ----------------------------------------------------------------------
+[debug] 
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  /Users/saksham/Desktop/WhatsApp/Html_Css/Profile/my-firebase-app
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] 
+[info] i  If you want to create a project in a Google Cloud organization or folder, please use "firebase projects:create" instead, and return to this command when you've created the project. 
+[debug] [2026-04-07T05:45:52.238Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-04-07T05:45:52.238Z] > authorizing via signed-in user (newsakshamdwivedi@gmail.com)
